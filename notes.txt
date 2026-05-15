@@ -1,0 +1,22 @@
+
+Reference Type 
+ - slice, map, channel, function, pointer (no worries about pointer)
+
+Value Type
+ - int, float, bool, string, struct (worries about pointer)
+
+var name string
+- Value to address -> &name
+- address to value -> *name 
+
+
+concurrency - schedule at same time but runs one one.
+parallelism - Run at same time, multiple core cpu is required.
+
+Go routine - thread
+
+Hi Team,
+
+Yesterday, I started the recommended go course. Today, I'll continue with it.
+
+

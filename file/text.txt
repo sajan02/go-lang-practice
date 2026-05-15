@@ -1,0 +1,3 @@
+Hello there!
+
+I'm simple go program that write file content to terminal
